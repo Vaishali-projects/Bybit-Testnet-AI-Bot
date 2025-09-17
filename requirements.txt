@@ -1,0 +1,7 @@
+pybit
+pandas
+numpy
+scikit-learn
+tensorflow
+ta
+python-dotenv
