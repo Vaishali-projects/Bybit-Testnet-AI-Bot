@@ -1,0 +1,12 @@
+# Environment variables - Contains secrets!
+.env
+
+# Python cache
+__pycache__/
+
+# Generated files
+saved_models/
+trading_bot.log
+
+# VSCode settings folder
+.vscode/
